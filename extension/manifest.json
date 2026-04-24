@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Clickbait Detector",
+  "version": "1.0.0",
+  "description": "Classify the current page's headline as clickbait or legitimate.",
+  "action": {
+    "default_title": "Clickbait Detector",
+    "default_popup": "popup.html"
+  },
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["http://localhost:8000/*"]
+}
