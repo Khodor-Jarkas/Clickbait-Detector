@@ -46,7 +46,7 @@ def main() -> None:
     PROCESSED_DIR.mkdir(parents=True, exist_ok=True)
     df = build_dataset()
     df.to_csv(PROCESSED_FILE, index=False)
-    print(f"Saved {len(df):,} rows → {PROCESSED_FILE}")
+    print(f"Saved {len(df):,} rows -> {PROCESSED_FILE}")
     print(df["label"].value_counts().rename({0: "legitimate", 1: "clickbait"}))
 
 

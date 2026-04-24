@@ -62,7 +62,7 @@ def main() -> None:
 
     MODEL_DIR.mkdir(parents=True, exist_ok=True)
     joblib.dump(pipe, MODEL_FILE)
-    print(f"Model saved → {MODEL_FILE}")
+    print(f"Model saved -> {MODEL_FILE}")
 
 
 if __name__ == "__main__":
